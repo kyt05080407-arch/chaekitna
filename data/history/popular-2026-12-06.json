@@ -1,0 +1,1653 @@
+{
+  "demo": false,
+  "generatedAt": "2026-12-07T02:12:16.848Z",
+  "startDt": "2026-11-30",
+  "endDt": "2026-12-06",
+  "period": "11월 30일~12월 6일",
+  "region": "",
+  "regionName": "전국",
+  "age": "",
+  "ageName": "",
+  "source": "도서관 정보나루 인기대출도서 (loanItemSrch)",
+  "items": [
+    {
+      "rank": 1,
+      "isbn13": "9788998441012",
+      "title": "모순",
+      "authors": "양귀자",
+      "publisher": "쓰다",
+      "year": "2013",
+      "cover": "https://bookthumb-phinf.pstatic.net/cover/071/902/07190270.jpg?type=m1&udate=20170801",
+      "loanCount": 731
+    },
+    {
+      "rank": 1,
+      "isbn13": "9791141602376",
+      "title": "안녕이라 그랬어",
+      "authors": "김애란",
+      "publisher": "문학동네",
+      "year": "2025",
+      "cover": "https://image.aladin.co.kr/product/36566/52/cover200/k462039240_1.jpg",
+      "loanCount": 731
+    },
+    {
+      "rank": 3,
+      "isbn13": "9788936434120",
+      "title": "소년이 온다",
+      "authors": "한강",
+      "publisher": "창비",
+      "year": "2014",
+      "cover": "https://image.aladin.co.kr/product/4086/97/cover/8936434128_2.jpg",
+      "loanCount": 720
+    },
+    {
+      "rank": 4,
+      "isbn13": "9788936439743",
+      "title": "혼모노",
+      "authors": "성해나",
+      "publisher": "창비",
+      "year": "2025",
+      "cover": "https://image.aladin.co.kr/product/36101/66/cover200/893643974x_1.jpg",
+      "loanCount": 657
+    },
+    {
+      "rank": 5,
+      "isbn13": "9791141602451",
+      "title": "절창",
+      "authors": "구병모",
+      "publisher": "문학동네",
+      "year": "2025",
+      "cover": "https://image.aladin.co.kr/product/37172/36/cover200/k662031678_1.jpg",
+      "loanCount": 610
+    },
+    {
+      "rank": 6,
+      "isbn13": "9788954681155",
+      "title": "홍학의 자리",
+      "authors": "정해연",
+      "publisher": "문학동네",
+      "year": "2021",
+      "cover": "https://image.aladin.co.kr/product/27587/94/cover/8954681158_1.jpg",
+      "loanCount": 559
+    },
+    {
+      "rank": 7,
+      "isbn13": "9791161571188",
+      "title": "불편한 편의점",
+      "authors": "김호연",
+      "publisher": "나무옆의자",
+      "year": "2021",
+      "cover": "https://image.aladin.co.kr/product/26942/84/cover/k582730818_1.jpg",
+      "loanCount": 556
+    },
+    {
+      "rank": 8,
+      "isbn13": "9788936439996",
+      "title": "찌니주의보",
+      "authors": "정지아",
+      "publisher": "창비",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/40013/75/cover200/8936439995_1.jpg",
+      "loanCount": 545
+    },
+    {
+      "rank": 9,
+      "isbn13": "9791168417199",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/32991/71/cover/k502936654_1.jpg",
+      "loanCount": 518
+    },
+    {
+      "rank": 10,
+      "isbn13": "9791170614043",
+      "title": "투명한 나선",
+      "authors": "히가시노 게이고, 김선영",
+      "publisher": "교보문고",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/39802/11/cover200/k082130602_3.jpg",
+      "loanCount": 512
+    },
+    {
+      "rank": 11,
+      "isbn13": "9791173473968",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/36208/50/cover200/k712038303_1.jpg",
+      "loanCount": 507
+    },
+    {
+      "rank": 12,
+      "isbn13": "9791168418844",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/34618/90/cover200/k522933982_1.jpg",
+      "loanCount": 498
+    },
+    {
+      "rank": 13,
+      "isbn13": "9791168418011",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/33815/12/cover200/k832930683_1.jpg",
+      "loanCount": 487
+    },
+    {
+      "rank": 14,
+      "isbn13": "9788925588735",
+      "title": "프로젝트 헤일메리",
+      "authors": "앤디 위어, 강동혁",
+      "publisher": "RHK(알에이치코리아)",
+      "year": "2021",
+      "cover": "https://image.aladin.co.kr/product/27045/43/cover/8925588730_1.jpg",
+      "loanCount": 481
+    },
+    {
+      "rank": 15,
+      "isbn13": "9791173114038",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/35371/5/cover200/k792035405_1.jpg",
+      "loanCount": 479
+    },
+    {
+      "rank": 16,
+      "isbn13": "9791168416369",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/32459/74/cover/k622935200_1.jpg",
+      "loanCount": 471
+    },
+    {
+      "rank": 17,
+      "isbn13": "9791173479939",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/37191/81/cover200/k042031295_1.jpg",
+      "loanCount": 464
+    },
+    {
+      "rank": 18,
+      "isbn13": "9788954682152",
+      "title": "작별하지 않는다",
+      "authors": "한강",
+      "publisher": "문학동네",
+      "year": "2021",
+      "cover": "https://image.aladin.co.kr/product/27877/5/cover/8954682154_1.jpg",
+      "loanCount": 462
+    },
+    {
+      "rank": 18,
+      "isbn13": "9791124137635",
+      "title": "한국사 이상현상 연구원",
+      "authors": "최인서",
+      "publisher": "빅피시",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/40090/97/cover200/k962130440_2.jpg",
+      "loanCount": 462
+    },
+    {
+      "rank": 20,
+      "isbn13": "9791141618575",
+      "title": "그랬다고 적었다",
+      "authors": "김애란",
+      "publisher": "문학동네",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/40019/36/cover200/k742130236_1.jpg",
+      "loanCount": 460
+    },
+    {
+      "rank": 21,
+      "isbn13": "9791168415232",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/31527/55/cover/k812832343_1.jpg",
+      "loanCount": 457
+    },
+    {
+      "rank": 22,
+      "isbn13": "9791168411685",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/29286/99/cover/k082837005_1.jpg",
+      "loanCount": 455
+    },
+    {
+      "rank": 23,
+      "isbn13": "9791199489561",
+      "title": "세네카, 오늘을 빼앗기고 있는 당신에게",
+      "authors": "루키우스 안나이우스 세네카",
+      "publisher": "논픽션",
+      "year": "2026",
+      "cover": "https://shopping-phinf.pstatic.net/main_6056845/60568459498.20260623201840.jpg",
+      "loanCount": 454
+    },
+    {
+      "rank": 24,
+      "isbn13": "9791141601300",
+      "title": "이중 하나는 거짓말",
+      "authors": "김애란",
+      "publisher": "문학동네",
+      "year": "2024",
+      "cover": "https://image.aladin.co.kr/product/34474/76/cover200/k292932634_1.jpg",
+      "loanCount": 452
+    },
+    {
+      "rank": 25,
+      "isbn13": "9791141691370",
+      "title": "가호",
+      "authors": "무라카미 하루키 (지은이), 홍은주 (옮긴이)",
+      "publisher": "문학동네",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/40321/63/cover200/k242131684_2.jpg",
+      "loanCount": 450
+    },
+    {
+      "rank": 26,
+      "isbn13": "9791168414471",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/30518/41/cover/k422830492_1.jpg",
+      "loanCount": 446
+    },
+    {
+      "rank": 27,
+      "isbn13": "9791164138197",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/27456/81/cover/k752733475_1.jpg",
+      "loanCount": 442
+    },
+    {
+      "rank": 28,
+      "isbn13": "9791164136261",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/25301/95/cover/k062633309_1.jpg",
+      "loanCount": 441
+    },
+    {
+      "rank": 28,
+      "isbn13": "9791194530701",
+      "title": "괴테는 모든 것을 말했다",
+      "authors": "스즈키 유이, 이지수",
+      "publisher": "콘텐츠그룹 포레스트",
+      "year": "2025",
+      "cover": "https://image.aladin.co.kr/product/37676/59/cover200/k212032349_1.jpg",
+      "loanCount": 441
+    },
+    {
+      "rank": 30,
+      "isbn13": "9791175487802",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/39134/78/cover200/k982137650_1.jpg",
+      "loanCount": 440
+    },
+    {
+      "rank": 31,
+      "isbn13": "9791168412477",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/29832/74/cover/k652838723_1.jpg",
+      "loanCount": 439
+    },
+    {
+      "rank": 32,
+      "isbn13": "9791175484290",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/37938/93/cover200/k232033352_2.jpg",
+      "loanCount": 435
+    },
+    {
+      "rank": 33,
+      "isbn13": "9791194891178",
+      "title": "빵충 사육 준수 사항",
+      "authors": "김혜영 (지은이)",
+      "publisher": "안전가옥",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/39872/66/cover200/k242130313_1.jpg",
+      "loanCount": 434
+    },
+    {
+      "rank": 34,
+      "isbn13": "9791164139897",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/28395/15/cover/k962835911_1.jpg",
+      "loanCount": 433
+    },
+    {
+      "rank": 35,
+      "isbn13": "9788954677158",
+      "title": "긴긴밤",
+      "authors": "루리 글·",
+      "publisher": "문학동네",
+      "year": "2021",
+      "cover": "https://image.aladin.co.kr/product/26302/71/cover/8954677150_1.jpg",
+      "loanCount": 428
+    },
+    {
+      "rank": 35,
+      "isbn13": "9791141617226",
+      "title": "시간의 감촉",
+      "authors": "은희경",
+      "publisher": "문학동네",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/39536/43/cover200/k182139749_1.jpg",
+      "loanCount": 428
+    },
+    {
+      "rank": 37,
+      "isbn13": "9791164137527",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/26556/36/cover/k602738939_1.jpg",
+      "loanCount": 425
+    },
+    {
+      "rank": 37,
+      "isbn13": "9791168343887",
+      "title": "주와 연",
+      "authors": "청예",
+      "publisher": "인플루엔셜",
+      "year": "2026",
+      "cover": "https://shopping-phinf.pstatic.net/main_6064140/60641400804.20260630090120.jpg",
+      "loanCount": 425
+    },
+    {
+      "rank": 39,
+      "isbn13": "9791199305304",
+      "title": "자몽살구클럽",
+      "authors": "한로로 (HANRORO) (지은이)",
+      "publisher": "어센틱",
+      "year": "2025",
+      "cover": "https://image.aladin.co.kr/product/36808/37/cover200/k082030009_1.jpg",
+      "loanCount": 424
+    },
+    {
+      "rank": 40,
+      "isbn13": "9791167141644",
+      "title": "서리꽃",
+      "authors": "조정래",
+      "publisher": "해냄(해냄출판사)",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/40064/80/cover200/k062130041_1.jpg",
+      "loanCount": 423
+    },
+    {
+      "rank": 41,
+      "isbn13": "9788949123493",
+      "title": "순례 주택",
+      "authors": "유은실",
+      "publisher": "비룡소",
+      "year": "2021",
+      "cover": "https://image.aladin.co.kr/product/26674/56/cover/8949123495_1.jpg",
+      "loanCount": 419
+    },
+    {
+      "rank": 42,
+      "isbn13": "9788937473401",
+      "title": "급류",
+      "authors": "정대건",
+      "publisher": "민음사",
+      "year": "2022",
+      "cover": "https://image.aladin.co.kr/product/30769/24/cover/8937473402_1.jpg",
+      "loanCount": 418
+    },
+    {
+      "rank": 43,
+      "isbn13": "9791164135592",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/24307/73/cover/k822630592_2.jpg",
+      "loanCount": 416
+    },
+    {
+      "rank": 44,
+      "isbn13": "9791168415409",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/31830/75/cover/k082833126_1.jpg",
+      "loanCount": 414
+    },
+    {
+      "rank": 45,
+      "isbn13": "9791168416598",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/32697/1/cover/k462936662_1.jpg",
+      "loanCount": 409
+    },
+    {
+      "rank": 46,
+      "isbn13": "9791164132454",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/20398/4/cover/k002635150_1.jpg",
+      "loanCount": 406
+    },
+    {
+      "rank": 47,
+      "isbn13": "9791164131686",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/19404/61/cover/k712635217_1.jpg",
+      "loanCount": 405
+    },
+    {
+      "rank": 48,
+      "isbn13": "9788936434595",
+      "title": "채식주의자",
+      "authors": "한강",
+      "publisher": "창비",
+      "year": "2022",
+      "cover": "https://image.aladin.co.kr/product/29137/2/cover/8936434594_1.jpg",
+      "loanCount": 399
+    },
+    {
+      "rank": 49,
+      "isbn13": "9791124248171",
+      "title": "인생을 위한 최소한의 생각",
+      "authors": "신영준,고영성",
+      "publisher": "상상스퀘어",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/38548/11/cover200/k192135753_1.jpg",
+      "loanCount": 395
+    },
+    {
+      "rank": 49,
+      "isbn13": "9791164134267",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/22327/46/cover/k782636924_1.jpg",
+      "loanCount": 395
+    },
+    {
+      "rank": 51,
+      "isbn13": "9791173325953",
+      "title": "흔한남매 과학 탐험대",
+      "authors": "흔한남매, 임혜영",
+      "publisher": "김영사",
+      "year": "2021",
+      "cover": "https://image.aladin.co.kr/product/39117/44/cover200/k652137351_2.jpg",
+      "loanCount": 392
+    },
+    {
+      "rank": 52,
+      "isbn13": "9791191114768",
+      "title": "단 한 번의 삶",
+      "authors": "김영하",
+      "publisher": "복복서가",
+      "year": "2025",
+      "cover": "https://image.aladin.co.kr/product/36114/12/cover200/s602038067_1.jpg",
+      "loanCount": 391
+    },
+    {
+      "rank": 53,
+      "isbn13": "9788936439965",
+      "title": "아코디언",
+      "authors": "천명관",
+      "publisher": "창비",
+      "year": "2026",
+      "cover": "https://shopping-phinf.pstatic.net/main_6041993/60419931459.20260612143521.jpg",
+      "loanCount": 389
+    },
+    {
+      "rank": 53,
+      "isbn13": "9791161571379",
+      "title": "불편한 편의점",
+      "authors": "김호연",
+      "publisher": "나무옆의자",
+      "year": "2022",
+      "cover": "https://image.aladin.co.kr/product/29858/98/cover/k432838027_1.jpg",
+      "loanCount": 389
+    },
+    {
+      "rank": 55,
+      "isbn13": "9791164134847",
+      "title": "흔한남매",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/23568/96/cover/k992638123_1.jpg",
+      "loanCount": 388
+    },
+    {
+      "rank": 55,
+      "isbn13": "9791175488458",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/39664/72/cover200/k322130298_1.jpg",
+      "loanCount": 388
+    },
+    {
+      "rank": 57,
+      "isbn13": "9791124038192",
+      "title": "나의 완벽한 장례식",
+      "authors": "조현선",
+      "publisher": "책읽어주는남자",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/38357/53/cover200/k952135368_1.jpg",
+      "loanCount": 387
+    },
+    {
+      "rank": 58,
+      "isbn13": "9791197377143",
+      "title": "어서오세요, 휴남동 서점입니다",
+      "authors": "황보름",
+      "publisher": "클레이하우스",
+      "year": "2022",
+      "cover": "https://image.aladin.co.kr/product/28685/95/cover/k362836265_1.jpg",
+      "loanCount": 385
+    },
+    {
+      "rank": 59,
+      "isbn13": "9791168413931",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/30224/42/cover/k502839203_1.jpg",
+      "loanCount": 384
+    },
+    {
+      "rank": 59,
+      "isbn13": "9791168414488",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/33398/15/cover/k562938512_1.jpg",
+      "loanCount": 384
+    },
+    {
+      "rank": 61,
+      "isbn13": "9791164136032",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/25055/39/cover/k002632646_1.jpg",
+      "loanCount": 381
+    },
+    {
+      "rank": 61,
+      "isbn13": "9791168419018",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/34875/95/cover200/k482933053_1.jpg",
+      "loanCount": 381
+    },
+    {
+      "rank": 61,
+      "isbn13": "9791175772892",
+      "title": "테오",
+      "authors": "앨런 레비, 노지양",
+      "publisher": "OFH(오팬하우스)",
+      "year": "2026",
+      "cover": "https://shopping-phinf.pstatic.net/main_6055035/60550358682.20260623071214.jpg",
+      "loanCount": 381
+    },
+    {
+      "rank": 64,
+      "isbn13": "9791194344438",
+      "title": "구멍청",
+      "authors": "백희나",
+      "publisher": "스토리보울",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/39169/48/cover200/k622138169_1.jpg",
+      "loanCount": 380
+    },
+    {
+      "rank": 65,
+      "isbn13": "9791173471780",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/36019/61/cover200/k872037826_1.jpg",
+      "loanCount": 379
+    },
+    {
+      "rank": 66,
+      "isbn13": "9791172134297",
+      "title": "인비인",
+      "authors": "성해나",
+      "publisher": "한겨레출판",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/39581/25/cover200/k692139247_2.jpg",
+      "loanCount": 371
+    },
+    {
+      "rank": 67,
+      "isbn13": "9791167764119",
+      "title": "세종의 나라 1 (양장)",
+      "authors": "김진명 (지은이)",
+      "publisher": "이타북스",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/38600/67/cover200/k562136472_2.jpg",
+      "loanCount": 370
+    },
+    {
+      "rank": 68,
+      "isbn13": "9791124497029",
+      "title": "사춘기 엄마의 오장육부",
+      "authors": "나민애",
+      "publisher": "서교책방",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/39067/21/cover200/k662137858_1.jpg",
+      "loanCount": 369
+    },
+    {
+      "rank": 68,
+      "isbn13": "9791168414822",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/30881/96/cover/k672831283_1.jpg",
+      "loanCount": 369
+    },
+    {
+      "rank": 70,
+      "isbn13": "9791175484887",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/37971/87/cover200/k002034865_1.jpg",
+      "loanCount": 368
+    },
+    {
+      "rank": 71,
+      "isbn13": "9788936455965",
+      "title": "겨울 이불",
+      "authors": "안녕달",
+      "publisher": "창비",
+      "year": "2023",
+      "cover": "https://image.aladin.co.kr/product/30722/20/cover/8936455966_1.jpg",
+      "loanCount": 367
+    },
+    {
+      "rank": 72,
+      "isbn13": "9791168416314",
+      "title": "흔한남매 이상한 나라의 고전 읽기",
+      "authors": "최재훈, 정주연",
+      "publisher": "미래엔",
+      "year": "2022",
+      "cover": "https://image.aladin.co.kr/product/32387/47/cover/k882935883_1.jpg",
+      "loanCount": 364
+    },
+    {
+      "rank": 73,
+      "isbn13": "9791130646381",
+      "title": "이처럼 사소한 것들",
+      "authors": "클레어 키건, 홍한별",
+      "publisher": "다산북스",
+      "year": "2023",
+      "cover": "https://shopping-phinf.pstatic.net/main_4390280/43902803626.20231108182642.jpg",
+      "loanCount": 362
+    },
+    {
+      "rank": 74,
+      "isbn13": "9788936447694",
+      "title": "고양이 해결사 깜냥",
+      "authors": "홍민정 동화, 김재희",
+      "publisher": "창비",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/23651/80/cover/8936447696_1.jpg",
+      "loanCount": 361
+    },
+    {
+      "rank": 75,
+      "isbn13": "9791168411852",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/29541/3/cover/k292837956_1.jpg",
+      "loanCount": 360
+    },
+    {
+      "rank": 75,
+      "isbn13": "9791173324123",
+      "title": "흔한남매 과학 탐험대",
+      "authors": "흔한남매, 임혜영",
+      "publisher": "김영사",
+      "year": "2021",
+      "cover": "https://image.aladin.co.kr/product/37906/10/cover200/k712033833_1.jpg",
+      "loanCount": 360
+    },
+    {
+      "rank": 77,
+      "isbn13": "9791192300818",
+      "title": "마흔에 읽는 쇼펜하우어",
+      "authors": "강용수",
+      "publisher": "유노콘텐츠그룹",
+      "year": "2023",
+      "cover": "https://image.aladin.co.kr/product/32361/59/cover/k592935565_1.jpg",
+      "loanCount": 359
+    },
+    {
+      "rank": 78,
+      "isbn13": "9791164138982",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/27892/11/cover/k652734308_1.jpg",
+      "loanCount": 357
+    },
+    {
+      "rank": 78,
+      "isbn13": "9791173322914",
+      "title": "흔한남매 과학 탐험대",
+      "authors": "흔한남매, 임혜영",
+      "publisher": "김영사",
+      "year": "2021",
+      "cover": "https://image.aladin.co.kr/product/37061/72/cover200/k632030237_1.jpg",
+      "loanCount": 357
+    },
+    {
+      "rank": 80,
+      "isbn13": "9791192372730",
+      "title": "위버멘쉬",
+      "authors": "프리디리히 니체, 어나니머스",
+      "publisher": "Rise(떠오름코퍼레이션)",
+      "year": "2025",
+      "cover": "https://image.aladin.co.kr/product/35902/54/cover200/k962037084_1.jpg",
+      "loanCount": 356
+    },
+    {
+      "rank": 81,
+      "isbn13": "9788936450533",
+      "title": "고양이 해결사 깜냥",
+      "authors": "홍민정 동화, 김재희",
+      "publisher": "창비",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/39375/36/cover200/8936450530_1.jpg",
+      "loanCount": 355
+    },
+    {
+      "rank": 81,
+      "isbn13": "9791165341909",
+      "title": "달러구트 꿈 백화점",
+      "authors": "이미예",
+      "publisher": "팩토리나인",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/24512/70/cover/k392630952_1.jpg",
+      "loanCount": 355
+    },
+    {
+      "rank": 83,
+      "isbn13": "9791198547514",
+      "title": "수족관",
+      "authors": "유래혁",
+      "publisher": "Postershop",
+      "year": "2023",
+      "cover": "https://image.aladin.co.kr/product/33081/18/cover/k582937507_1.jpg",
+      "loanCount": 354
+    },
+    {
+      "rank": 84,
+      "isbn13": "9791158161767",
+      "title": "이 지랄맞음이 쌓여 축제가 되겠지",
+      "authors": "조승리",
+      "publisher": "달 출판사",
+      "year": "2024",
+      "cover": "https://image.aladin.co.kr/product/33696/25/cover/k962939047_1.jpg",
+      "loanCount": 353
+    },
+    {
+      "rank": 84,
+      "isbn13": "9791168344044",
+      "title": "지푸라기 왕관을 쓴 여자",
+      "authors": "박상영",
+      "publisher": "인플루엔셜",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/39834/40/cover200/k032130812_1.jpg",
+      "loanCount": 353
+    },
+    {
+      "rank": 86,
+      "isbn13": "9791173321610",
+      "title": "흔한남매 과학 탐험대",
+      "authors": "흔한남매, 임혜영",
+      "publisher": "김영사",
+      "year": "2021",
+      "cover": "https://image.aladin.co.kr/product/36215/39/cover200/k562038627_2.jpg",
+      "loanCount": 351
+    },
+    {
+      "rank": 87,
+      "isbn13": "9791164137121",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/25812/8/cover/k352736335_1.jpg",
+      "loanCount": 349
+    },
+    {
+      "rank": 87,
+      "isbn13": "9791168418516",
+      "title": "흔한남매 이무기",
+      "authors": "흔한남매, 도니패밀리",
+      "publisher": "미래엔",
+      "year": "2023",
+      "cover": "https://image.aladin.co.kr/product/34240/43/cover200/k252931432_2.jpg",
+      "loanCount": 349
+    },
+    {
+      "rank": 89,
+      "isbn13": "9791193235966",
+      "title": "윗집 부부",
+      "authors": "황보름",
+      "publisher": "클레이하우스",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/39532/5/cover200/k602139634_1.jpg",
+      "loanCount": 348
+    },
+    {
+      "rank": 90,
+      "isbn13": "9791130662985",
+      "title": "다판다 편의점",
+      "authors": "강효미, 밤코",
+      "publisher": "다산북스",
+      "year": "2025",
+      "cover": "https://image.aladin.co.kr/product/35737/1/cover200/k352036535_1.jpg",
+      "loanCount": 347
+    },
+    {
+      "rank": 90,
+      "isbn13": "9791162540640",
+      "title": "아주 작은 습관의 힘",
+      "authors": "제임스 클리어, 이한이",
+      "publisher": "비즈니스북스",
+      "year": "2019",
+      "cover": "https://image.aladin.co.kr/product/18228/51/cover/k832534441_1.jpg",
+      "loanCount": 347
+    },
+    {
+      "rank": 92,
+      "isbn13": "9788954681179",
+      "title": "밝은 밤",
+      "authors": "최은영",
+      "publisher": "문학동네",
+      "year": "2021",
+      "cover": "https://image.aladin.co.kr/product/27541/91/cover/8954681174_1.jpg",
+      "loanCount": 345
+    },
+    {
+      "rank": 93,
+      "isbn13": "9791164137923",
+      "title": "흔한남매의 흔한 호기심",
+      "authors": "흔한남매, 유난희",
+      "publisher": "미래엔",
+      "year": "2020",
+      "cover": "https://image.aladin.co.kr/product/27025/25/cover/k542730528_2.jpg",
+      "loanCount": 344
+    },
+    {
+      "rank": 94,
+      "isbn13": "9791168415034",
+      "title": "흔한남매 이상한 나라의 고전 읽기",
+      "authors": "최재훈, 정주연",
+      "publisher": "미래엔",
+      "year": "2022",
+      "cover": "https://image.aladin.co.kr/product/31222/3/cover/k112831250_1.jpg",
+      "loanCount": 343
+    },
+    {
+      "rank": 95,
+      "isbn13": "9791169087520",
+      "title": "녹색 절벽의 신자들",
+      "authors": "조예은 (지은이)",
+      "publisher": "오리지널스",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/40129/15/cover200/k242131861_1.jpg",
+      "loanCount": 341
+    },
+    {
+      "rank": 96,
+      "isbn13": "9791167141651",
+      "title": "서리꽃",
+      "authors": "조정래",
+      "publisher": "해냄(해냄출판사)",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/40064/81/cover200/k032130041_1.jpg",
+      "loanCount": 340
+    },
+    {
+      "rank": 96,
+      "isbn13": "9791168415331",
+      "title": "흔한남매 이상한 나라의 고전 읽기",
+      "authors": "최재훈, 정주연",
+      "publisher": "미래엔",
+      "year": "2022",
+      "cover": "https://image.aladin.co.kr/product/33575/91/cover/k582939392_1.jpg",
+      "loanCount": 340
+    },
+    {
+      "rank": 96,
+      "isbn13": "9791191824582",
+      "title": "태양 아래 올리브",
+      "authors": "김초엽 (지은이)",
+      "publisher": "자이언트북스",
+      "year": "2026",
+      "cover": "https://image.aladin.co.kr/product/39890/8/cover200/k512130727_1.jpg",
+      "loanCount": 340
+    },
+    {
+      "rank": 99,
+      "isbn13": "9791168413955",
+      "title": "흔한남매 이상한 나라의 고전 읽기",
+      "authors": "최재훈, 정주연",
+      "publisher": "미래엔",
+      "year": "2022",
+      "cover": "https://image.aladin.co.kr/product/30340/91/cover/k052839448_1.jpg",
+      "loanCount": 339
+    },
+    {
+      "rank": 100,
+      "isbn13": "9791130677415",
+      "title": "다판다 편의점",
+      "authors": "강효미, 밤코",
+      "publisher": "다산북스",
+      "year": "2025",
+      "cover": "https://image.aladin.co.kr/product/39448/53/cover200/k752139497_1.jpg",
+      "loanCount": 338
+    }
+  ],
+  "groups": [
+    {
+      "age": "14",
+      "label": "10대",
+      "basis": "청소년",
+      "items": [
+        {
+          "rank": 1,
+          "isbn13": "9788936434120",
+          "title": "소년이 온다",
+          "authors": "한강",
+          "publisher": "창비",
+          "year": "2014",
+          "cover": "https://image.aladin.co.kr/product/4086/97/cover/8936434128_2.jpg",
+          "loanCount": 70
+        },
+        {
+          "rank": 2,
+          "isbn13": "9791191043297",
+          "title": "오늘 밤, 세계에서 이 사랑이 사라진다 해도",
+          "authors": "이치조 미사키, 권영주",
+          "publisher": "바이포엠",
+          "year": "2021",
+          "cover": "https://image.aladin.co.kr/product/27407/79/cover/k362732558_1.jpg",
+          "loanCount": 45
+        },
+        {
+          "rank": 3,
+          "isbn13": "9791198547514",
+          "title": "수족관",
+          "authors": "유래혁",
+          "publisher": "Postershop",
+          "year": "2023",
+          "cover": "https://image.aladin.co.kr/product/33081/18/cover/k582937507_1.jpg",
+          "loanCount": 42
+        },
+        {
+          "rank": 4,
+          "isbn13": "9788954682152",
+          "title": "작별하지 않는다",
+          "authors": "한강",
+          "publisher": "문학동네",
+          "year": "2021",
+          "cover": "https://image.aladin.co.kr/product/27877/5/cover/8954682154_1.jpg",
+          "loanCount": 40
+        },
+        {
+          "rank": 5,
+          "isbn13": "9788937473401",
+          "title": "급류",
+          "authors": "정대건",
+          "publisher": "민음사",
+          "year": "2022",
+          "cover": "https://image.aladin.co.kr/product/30769/24/cover/8937473402_1.jpg",
+          "loanCount": 39
+        },
+        {
+          "rank": 5,
+          "isbn13": "9791141602451",
+          "title": "절창",
+          "authors": "구병모",
+          "publisher": "문학동네",
+          "year": "2025",
+          "cover": "https://image.aladin.co.kr/product/37172/36/cover200/k662031678_1.jpg",
+          "loanCount": 39
+        },
+        {
+          "rank": 7,
+          "isbn13": "9788956609959",
+          "title": "종의 기원",
+          "authors": "정유정",
+          "publisher": "은행나무",
+          "year": "2016",
+          "cover": "https://image.aladin.co.kr/product/7492/9/cover/8956609950_2.jpg",
+          "loanCount": 35
+        },
+        {
+          "rank": 8,
+          "isbn13": "9788936434595",
+          "title": "채식주의자",
+          "authors": "한강",
+          "publisher": "창비",
+          "year": "2022",
+          "cover": "https://image.aladin.co.kr/product/29137/2/cover/8936434594_1.jpg",
+          "loanCount": 34
+        },
+        {
+          "rank": 9,
+          "isbn13": "9791190090261",
+          "title": "천 개의 파랑",
+          "authors": "천선란",
+          "publisher": "허블",
+          "year": "2020",
+          "cover": "https://image.aladin.co.kr/product/24895/69/cover/k882632470_2.jpg",
+          "loanCount": 31
+        },
+        {
+          "rank": 10,
+          "isbn13": "9791199305304",
+          "title": "자몽살구클럽",
+          "authors": "한로로 (HANRORO) (지은이)",
+          "publisher": "어센틱",
+          "year": "2025",
+          "cover": "https://image.aladin.co.kr/product/36808/37/cover200/k082030009_1.jpg",
+          "loanCount": 30
+        }
+      ]
+    },
+    {
+      "age": "20",
+      "label": "20대",
+      "items": [
+        {
+          "rank": 1,
+          "isbn13": "9788998441012",
+          "title": "모순",
+          "authors": "양귀자",
+          "publisher": "쓰다",
+          "year": "2013",
+          "cover": "https://bookthumb-phinf.pstatic.net/cover/071/902/07190270.jpg?type=m1&udate=20170801",
+          "loanCount": 118
+        },
+        {
+          "rank": 2,
+          "isbn13": "9791141602451",
+          "title": "절창",
+          "authors": "구병모",
+          "publisher": "문학동네",
+          "year": "2025",
+          "cover": "https://image.aladin.co.kr/product/37172/36/cover200/k662031678_1.jpg",
+          "loanCount": 114
+        },
+        {
+          "rank": 3,
+          "isbn13": "9788936434120",
+          "title": "소년이 온다",
+          "authors": "한강",
+          "publisher": "창비",
+          "year": "2014",
+          "cover": "https://image.aladin.co.kr/product/4086/97/cover/8936434128_2.jpg",
+          "loanCount": 99
+        },
+        {
+          "rank": 4,
+          "isbn13": "9788954681155",
+          "title": "홍학의 자리",
+          "authors": "정해연",
+          "publisher": "문학동네",
+          "year": "2021",
+          "cover": "https://image.aladin.co.kr/product/27587/94/cover/8954681158_1.jpg",
+          "loanCount": 93
+        },
+        {
+          "rank": 5,
+          "isbn13": "9791124137635",
+          "title": "한국사 이상현상 연구원",
+          "authors": "최인서",
+          "publisher": "빅피시",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/40090/97/cover200/k962130440_2.jpg",
+          "loanCount": 76
+        },
+        {
+          "rank": 6,
+          "isbn13": "9788937473401",
+          "title": "급류",
+          "authors": "정대건",
+          "publisher": "민음사",
+          "year": "2022",
+          "cover": "https://image.aladin.co.kr/product/30769/24/cover/8937473402_1.jpg",
+          "loanCount": 75
+        },
+        {
+          "rank": 7,
+          "isbn13": "9788936434595",
+          "title": "채식주의자",
+          "authors": "한강",
+          "publisher": "창비",
+          "year": "2022",
+          "cover": "https://image.aladin.co.kr/product/29137/2/cover/8936434594_1.jpg",
+          "loanCount": 69
+        },
+        {
+          "rank": 7,
+          "isbn13": "9788936439743",
+          "title": "혼모노",
+          "authors": "성해나",
+          "publisher": "창비",
+          "year": "2025",
+          "cover": "https://image.aladin.co.kr/product/36101/66/cover200/893643974x_1.jpg",
+          "loanCount": 69
+        },
+        {
+          "rank": 9,
+          "isbn13": "9788998441074",
+          "title": "나는 소망한다 내게 금지된 것을",
+          "authors": "양귀자",
+          "publisher": "쓰다",
+          "year": "2019",
+          "cover": "https://image.aladin.co.kr/product/18936/52/cover/8998441071_1.jpg",
+          "loanCount": 65
+        },
+        {
+          "rank": 10,
+          "isbn13": "9791169087520",
+          "title": "녹색 절벽의 신자들",
+          "authors": "조예은 (지은이)",
+          "publisher": "오리지널스",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/40129/15/cover200/k242131861_1.jpg",
+          "loanCount": 62
+        }
+      ]
+    },
+    {
+      "age": "30",
+      "label": "30대",
+      "items": [
+        {
+          "rank": 1,
+          "isbn13": "9788998441012",
+          "title": "모순",
+          "authors": "양귀자",
+          "publisher": "쓰다",
+          "year": "2013",
+          "cover": "https://bookthumb-phinf.pstatic.net/cover/071/902/07190270.jpg?type=m1&udate=20170801",
+          "loanCount": 151
+        },
+        {
+          "rank": 2,
+          "isbn13": "9791124137635",
+          "title": "한국사 이상현상 연구원",
+          "authors": "최인서",
+          "publisher": "빅피시",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/40090/97/cover200/k962130440_2.jpg",
+          "loanCount": 144
+        },
+        {
+          "rank": 3,
+          "isbn13": "9791168343887",
+          "title": "주와 연",
+          "authors": "청예",
+          "publisher": "인플루엔셜",
+          "year": "2026",
+          "cover": "https://shopping-phinf.pstatic.net/main_6064140/60641400804.20260630090120.jpg",
+          "loanCount": 138
+        },
+        {
+          "rank": 4,
+          "isbn13": "9788936439743",
+          "title": "혼모노",
+          "authors": "성해나",
+          "publisher": "창비",
+          "year": "2025",
+          "cover": "https://image.aladin.co.kr/product/36101/66/cover200/893643974x_1.jpg",
+          "loanCount": 135
+        },
+        {
+          "rank": 5,
+          "isbn13": "9791194891178",
+          "title": "빵충 사육 준수 사항",
+          "authors": "김혜영 (지은이)",
+          "publisher": "안전가옥",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/39872/66/cover200/k242130313_1.jpg",
+          "loanCount": 128
+        },
+        {
+          "rank": 6,
+          "isbn13": "9791141602376",
+          "title": "안녕이라 그랬어",
+          "authors": "김애란",
+          "publisher": "문학동네",
+          "year": "2025",
+          "cover": "https://image.aladin.co.kr/product/36566/52/cover200/k462039240_1.jpg",
+          "loanCount": 121
+        },
+        {
+          "rank": 7,
+          "isbn13": "9788954681155",
+          "title": "홍학의 자리",
+          "authors": "정해연",
+          "publisher": "문학동네",
+          "year": "2021",
+          "cover": "https://image.aladin.co.kr/product/27587/94/cover/8954681158_1.jpg",
+          "loanCount": 120
+        },
+        {
+          "rank": 8,
+          "isbn13": "9788936434120",
+          "title": "소년이 온다",
+          "authors": "한강",
+          "publisher": "창비",
+          "year": "2014",
+          "cover": "https://image.aladin.co.kr/product/4086/97/cover/8936434128_2.jpg",
+          "loanCount": 117
+        },
+        {
+          "rank": 9,
+          "isbn13": "9788925588735",
+          "title": "프로젝트 헤일메리",
+          "authors": "앤디 위어, 강동혁",
+          "publisher": "RHK(알에이치코리아)",
+          "year": "2021",
+          "cover": "https://image.aladin.co.kr/product/27045/43/cover/8925588730_1.jpg",
+          "loanCount": 112
+        },
+        {
+          "rank": 10,
+          "isbn13": "9788998441074",
+          "title": "나는 소망한다 내게 금지된 것을",
+          "authors": "양귀자",
+          "publisher": "쓰다",
+          "year": "2019",
+          "cover": "https://image.aladin.co.kr/product/18936/52/cover/8998441071_1.jpg",
+          "loanCount": 110
+        }
+      ]
+    },
+    {
+      "age": "40",
+      "label": "40대",
+      "items": [
+        {
+          "rank": 1,
+          "isbn13": "9791141602376",
+          "title": "안녕이라 그랬어",
+          "authors": "김애란",
+          "publisher": "문학동네",
+          "year": "2025",
+          "cover": "https://image.aladin.co.kr/product/36566/52/cover200/k462039240_1.jpg",
+          "loanCount": 242
+        },
+        {
+          "rank": 2,
+          "isbn13": "9791124497029",
+          "title": "사춘기 엄마의 오장육부",
+          "authors": "나민애",
+          "publisher": "서교책방",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/39067/21/cover200/k662137858_1.jpg",
+          "loanCount": 230
+        },
+        {
+          "rank": 3,
+          "isbn13": "9791168417199",
+          "title": "흔한남매",
+          "authors": "흔한남매, 유난희",
+          "publisher": "미래엔",
+          "year": "2019",
+          "cover": "https://image.aladin.co.kr/product/32991/71/cover/k502936654_1.jpg",
+          "loanCount": 218
+        },
+        {
+          "rank": 4,
+          "isbn13": "9791161571188",
+          "title": "불편한 편의점",
+          "authors": "김호연",
+          "publisher": "나무옆의자",
+          "year": "2021",
+          "cover": "https://image.aladin.co.kr/product/26942/84/cover/k582730818_1.jpg",
+          "loanCount": 214
+        },
+        {
+          "rank": 5,
+          "isbn13": "9791173473968",
+          "title": "흔한남매",
+          "authors": "흔한남매, 유난희",
+          "publisher": "미래엔",
+          "year": "2019",
+          "cover": "https://image.aladin.co.kr/product/36208/50/cover200/k712038303_1.jpg",
+          "loanCount": 212
+        },
+        {
+          "rank": 6,
+          "isbn13": "9788936439996",
+          "title": "찌니주의보",
+          "authors": "정지아",
+          "publisher": "창비",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/40013/75/cover200/8936439995_1.jpg",
+          "loanCount": 210
+        },
+        {
+          "rank": 7,
+          "isbn13": "9788949123493",
+          "title": "순례 주택",
+          "authors": "유은실",
+          "publisher": "비룡소",
+          "year": "2021",
+          "cover": "https://image.aladin.co.kr/product/26674/56/cover/8949123495_1.jpg",
+          "loanCount": 202
+        },
+        {
+          "rank": 8,
+          "isbn13": "9788936434120",
+          "title": "소년이 온다",
+          "authors": "한강",
+          "publisher": "창비",
+          "year": "2014",
+          "cover": "https://image.aladin.co.kr/product/4086/97/cover/8936434128_2.jpg",
+          "loanCount": 199
+        },
+        {
+          "rank": 8,
+          "isbn13": "9791168415232",
+          "title": "흔한남매",
+          "authors": "흔한남매, 유난희",
+          "publisher": "미래엔",
+          "year": "2019",
+          "cover": "https://image.aladin.co.kr/product/31527/55/cover/k812832343_1.jpg",
+          "loanCount": 199
+        },
+        {
+          "rank": 10,
+          "isbn13": "9791170614043",
+          "title": "투명한 나선",
+          "authors": "히가시노 게이고, 김선영",
+          "publisher": "교보문고",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/39802/11/cover200/k082130602_3.jpg",
+          "loanCount": 197
+        }
+      ]
+    },
+    {
+      "age": "50",
+      "label": "50대",
+      "items": [
+        {
+          "rank": 1,
+          "isbn13": "9791141602376",
+          "title": "안녕이라 그랬어",
+          "authors": "김애란",
+          "publisher": "문학동네",
+          "year": "2025",
+          "cover": "https://image.aladin.co.kr/product/36566/52/cover200/k462039240_1.jpg",
+          "loanCount": 177
+        },
+        {
+          "rank": 2,
+          "isbn13": "9788936439743",
+          "title": "혼모노",
+          "authors": "성해나",
+          "publisher": "창비",
+          "year": "2025",
+          "cover": "https://image.aladin.co.kr/product/36101/66/cover200/893643974x_1.jpg",
+          "loanCount": 134
+        },
+        {
+          "rank": 3,
+          "isbn13": "9788998441012",
+          "title": "모순",
+          "authors": "양귀자",
+          "publisher": "쓰다",
+          "year": "2013",
+          "cover": "https://bookthumb-phinf.pstatic.net/cover/071/902/07190270.jpg?type=m1&udate=20170801",
+          "loanCount": 132
+        },
+        {
+          "rank": 3,
+          "isbn13": "9791167141644",
+          "title": "서리꽃",
+          "authors": "조정래",
+          "publisher": "해냄(해냄출판사)",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/40064/80/cover200/k062130041_1.jpg",
+          "loanCount": 132
+        },
+        {
+          "rank": 5,
+          "isbn13": "9788936439996",
+          "title": "찌니주의보",
+          "authors": "정지아",
+          "publisher": "창비",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/40013/75/cover200/8936439995_1.jpg",
+          "loanCount": 131
+        },
+        {
+          "rank": 6,
+          "isbn13": "9791199489561",
+          "title": "세네카, 오늘을 빼앗기고 있는 당신에게",
+          "authors": "루키우스 안나이우스 세네카",
+          "publisher": "논픽션",
+          "year": "2026",
+          "cover": "https://shopping-phinf.pstatic.net/main_6056845/60568459498.20260623201840.jpg",
+          "loanCount": 129
+        },
+        {
+          "rank": 7,
+          "isbn13": "9791124248171",
+          "title": "인생을 위한 최소한의 생각",
+          "authors": "신영준,고영성",
+          "publisher": "상상스퀘어",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/38548/11/cover200/k192135753_1.jpg",
+          "loanCount": 126
+        },
+        {
+          "rank": 8,
+          "isbn13": "9791141691370",
+          "title": "가호",
+          "authors": "무라카미 하루키 (지은이), 홍은주 (옮긴이)",
+          "publisher": "문학동네",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/40321/63/cover200/k242131684_2.jpg",
+          "loanCount": 114
+        },
+        {
+          "rank": 9,
+          "isbn13": "9791141617226",
+          "title": "시간의 감촉",
+          "authors": "은희경",
+          "publisher": "문학동네",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/39536/43/cover200/k182139749_1.jpg",
+          "loanCount": 112
+        },
+        {
+          "rank": 9,
+          "isbn13": "9791170614043",
+          "title": "투명한 나선",
+          "authors": "히가시노 게이고, 김선영",
+          "publisher": "교보문고",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/39802/11/cover200/k082130602_3.jpg",
+          "loanCount": 112
+        }
+      ]
+    },
+    {
+      "age": "60",
+      "label": "60대 이상",
+      "items": [
+        {
+          "rank": 1,
+          "isbn13": "9791167141644",
+          "title": "서리꽃",
+          "authors": "조정래",
+          "publisher": "해냄(해냄출판사)",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/40064/80/cover200/k062130041_1.jpg",
+          "loanCount": 155
+        },
+        {
+          "rank": 2,
+          "isbn13": "9791167141651",
+          "title": "서리꽃",
+          "authors": "조정래",
+          "publisher": "해냄(해냄출판사)",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/40064/81/cover200/k032130041_1.jpg",
+          "loanCount": 141
+        },
+        {
+          "rank": 3,
+          "isbn13": "9791141617226",
+          "title": "시간의 감촉",
+          "authors": "은희경",
+          "publisher": "문학동네",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/39536/43/cover200/k182139749_1.jpg",
+          "loanCount": 81
+        },
+        {
+          "rank": 4,
+          "isbn13": "9791167764119",
+          "title": "세종의 나라 1 (양장)",
+          "authors": "김진명 (지은이)",
+          "publisher": "이타북스",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/38600/67/cover200/k562136472_2.jpg",
+          "loanCount": 73
+        },
+        {
+          "rank": 5,
+          "isbn13": "9788954682152",
+          "title": "작별하지 않는다",
+          "authors": "한강",
+          "publisher": "문학동네",
+          "year": "2021",
+          "cover": "https://image.aladin.co.kr/product/27877/5/cover/8954682154_1.jpg",
+          "loanCount": 68
+        },
+        {
+          "rank": 6,
+          "isbn13": "9791141602376",
+          "title": "안녕이라 그랬어",
+          "authors": "김애란",
+          "publisher": "문학동네",
+          "year": "2025",
+          "cover": "https://image.aladin.co.kr/product/36566/52/cover200/k462039240_1.jpg",
+          "loanCount": 66
+        },
+        {
+          "rank": 7,
+          "isbn13": "9788936439880",
+          "title": "할매",
+          "authors": "황석영",
+          "publisher": "창비",
+          "year": "2025",
+          "cover": "https://image.aladin.co.kr/product/37966/51/cover200/893643988x_1.jpg",
+          "loanCount": 64
+        },
+        {
+          "rank": 7,
+          "isbn13": "9788936439996",
+          "title": "찌니주의보",
+          "authors": "정지아",
+          "publisher": "창비",
+          "year": "2026",
+          "cover": "https://image.aladin.co.kr/product/40013/75/cover200/8936439995_1.jpg",
+          "loanCount": 64
+        },
+        {
+          "rank": 7,
+          "isbn13": "9788998441012",
+          "title": "모순",
+          "authors": "양귀자",
+          "publisher": "쓰다",
+          "year": "2013",
+          "cover": "https://bookthumb-phinf.pstatic.net/cover/071/902/07190270.jpg?type=m1&udate=20170801",
+          "loanCount": 64
+        },
+        {
+          "rank": 10,
+          "isbn13": "9788936434120",
+          "title": "소년이 온다",
+          "authors": "한강",
+          "publisher": "창비",
+          "year": "2014",
+          "cover": "https://image.aladin.co.kr/product/4086/97/cover/8936434128_2.jpg",
+          "loanCount": 63
+        }
+      ]
+    }
+  ]
+}
